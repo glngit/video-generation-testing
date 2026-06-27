@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "lastUsedProvider": "ollama",
+  "providers": {
+    "ollama": {
+      "settings": {
+        "provider": "ollama",
+        "model": "qwen3.6:27b",
+        "baseUrl": "https://downtown-wool-glance-buck.trycloudflare.com",
+        "timeout": 70000
+      },
+      "updatedAt": "2026-06-27T05:16:14.511Z",
+      "tokenSource": "migration"
+    },
+    "sapaicore": {
+      "settings": {
+        "provider": "sapaicore",
+        "model": "gpt-5.5",
+        "timeout": 70000,
+        "sap": {
+          "useOrchestrationMode": true
+        }
+      },
+      "updatedAt": "2026-06-27T04:18:12.524Z",
+      "tokenSource": "migration"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+python>=3.7
+logging
+pathlib
+argparse
+pytest>=6.0.0
+black>=21.0.0
+flake8>=3.8.0
+setuptools>=50.0.0
+wheel>=0.36.0
+
+[dev]
+pytest>=6.0.0
+black>=21.0.0
+flake8>=3.8.0

@@ -1,0 +1,92 @@
+{
+  "welcomeViewCompleted": true,
+  "__vscodeMigrationVersion": 2,
+  "clineVersion": "4.0.0",
+  "remoteRulesToggles": {},
+  "remoteWorkflowToggles": {},
+  "remoteSkillsToggles": {},
+  "openAiHeaders": {},
+  "sapAiCoreUseOrchestrationMode": true,
+  "ocaMode": "internal",
+  "planModeApiProvider": "ollama",
+  "planModeOpenRouterModelId": "stepfun/step-3.7-flash",
+  "planModeOpenRouterModelInfo": {
+    "name": "StepFun: Step 3.7 Flash",
+    "maxTokens": 256000,
+    "contextWindow": 256000,
+    "supportsImages": true,
+    "supportsPromptCache": false,
+    "inputPrice": 0.19999999999999998,
+    "outputPrice": 1.15,
+    "cacheReadsPrice": 0.04,
+    "description": "Step 3.7 Flash is StepFun's latest high-efficiency multimodal Mixture-of-Experts model. It pairs a 196B-parameter language backbone with a vision encoder for native image and video understanding, activating roughly 11B parameters...",
+    "thinkingConfig": {
+      "maxBudget": 6000
+    }
+  },
+  "actModeApiProvider": "ollama",
+  "actModeOpenRouterModelId": "stepfun/step-3.7-flash",
+  "actModeOpenRouterModelInfo": {
+    "name": "StepFun: Step 3.7 Flash",
+    "maxTokens": 256000,
+    "contextWindow": 256000,
+    "supportsImages": true,
+    "supportsPromptCache": false,
+    "inputPrice": 0.19999999999999998,
+    "outputPrice": 1.15,
+    "cacheReadsPrice": 0.04,
+    "description": "Step 3.7 Flash is StepFun's latest high-efficiency multimodal Mixture-of-Experts model. It pairs a 196B-parameter language backbone with a vision encoder for native image and video understanding, activating roughly 11B parameters...",
+    "thinkingConfig": {
+      "maxBudget": 6000
+    }
+  },
+  "ollamaBaseUrl": "https://downtown-wool-glance-buck.trycloudflare.com",
+  "ollamaApiOptionsCtxNum": "32768",
+  "requestTimeoutMs": 85000,
+  "planModeOllamaModelId": "qwen3.6:27b",
+  "actModeOllamaModelId": "qwen3.6:27b",
+  "lastShownAnnouncementId": "4.0",
+  "autoApprovalSettings": {
+    "version": 24,
+    "enabled": true,
+    "favorites": [],
+    "maxRequests": 20,
+    "actions": {
+      "readFiles": true,
+      "readFilesExternally": false,
+      "editFiles": true,
+      "editFilesExternally": true,
+      "executeSafeCommands": true,
+      "executeAllCommands": false,
+      "useBrowser": true,
+      "useMcp": true
+    },
+    "enableNotifications": false
+  },
+  "workspaceRoots": [
+    {
+      "path": "/teamspace/studios/this_studio",
+      "name": "this_studio",
+      "vcs": "none"
+    }
+  ],
+  "primaryRootIndex": 0,
+  "globalWorkflowToggles": {},
+  "globalClineRulesToggles": {},
+  "browserSettings": {
+    "viewport": {
+      "width": 900,
+      "height": 600
+    },
+    "remoteBrowserEnabled": false,
+    "remoteBrowserHost": "http://localhost:9222",
+    "chromeExecutablePath": "",
+    "disableToolUse": true,
+    "customArgs": ""
+  },
+  "defaultTerminalProfile": "zsh",
+  "terminalReuseEnabled": true,
+  "vscodeTerminalExecutionMode": "backgroundExec",
+  "telemetrySetting": "enabled",
+  "mode": "act"
+}

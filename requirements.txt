@@ -1,0 +1,32 @@
+# Video Generation Application Requirements
+
+# Core Python dependencies
+# Python 3.7+ required (not a pip package)
+
+# For logging and configuration
+logging
+
+# For file operations
+pathlib
+
+# For command-line interface
+argparse
+
+# Optional: If you plan to use specific video generation libraries,
+# add them here. These are examples only:
+# torch>=1.9.0
+# torchvision>=0.10.0
+# diffusers>=0.10.0
+# transformers>=4.20.0
+# opencv-python>=4.5.0
+# pillow>=8.0.0
+# numpy>=1.19.0
+
+# For development and testing
+pytest>=6.0.0
+black>=21.0.0
+flake8>=3.8.0
+
+# For packaging
+setuptools>=50.0.0
+wheel>=0.36.0

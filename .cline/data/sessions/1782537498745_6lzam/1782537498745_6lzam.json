@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "session_id": "1782537498745_6lzam",
+  "source": "vscode",
+  "pid": 1252,
+  "started_at": "2026-06-27T05:18:18.746Z",
+  "ended_at": "2026-06-27T06:04:37.828Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": true,
+  "provider": "ollama",
+  "model": "qwen3.6:27b",
+  "cwd": "/teamspace/studios/this_studio",
+  "workspace_root": "/teamspace/studios/this_studio",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "Hi change the code.",
+  "metadata": {
+    "title": "Hi change the code.",
+    "isFavorited": false,
+    "size": 198423,
+    "totalCost": 0,
+    "tokensIn": 150605,
+    "tokensOut": 4854,
+    "cacheWrites": 0,
+    "cacheReads": 0,
+    "modelId": "qwen3.6:27b",
+    "aggregatedAgentsCost": 0,
+    "usage": {
+      "inputTokens": 566982,
+      "outputTokens": 10424,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalCost": 0
+    },
+    "aggregateUsage": {
+      "inputTokens": 566982,
+      "outputTokens": 10424,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalCost": 0
+    }
+  },
+  "messages_path": "/teamspace/studios/this_studio/.cline/data/sessions/1782537498745_6lzam/1782537498745_6lzam.messages.json"
+}

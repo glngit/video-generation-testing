@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "session_id": "1782534975487_3vqvq",
+  "source": "vscode",
+  "pid": 1252,
+  "started_at": "2026-06-27T04:36:15.496Z",
+  "ended_at": "2026-06-27T05:18:00.194Z",
+  "exit_code": 0,
+  "status": "completed",
+  "interactive": true,
+  "provider": "ollama",
+  "model": "qwen3.6:27b",
+  "cwd": "/teamspace/studios/this_studio",
+  "workspace_root": "/teamspace/studios/this_studio",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "Hri",
+  "metadata": {
+    "title": "Hri",
+    "isFavorited": false,
+    "size": 160873,
+    "totalCost": 0,
+    "tokensIn": 98180,
+    "tokensOut": 124,
+    "cacheWrites": 0,
+    "cacheReads": 0,
+    "modelId": "qwen3.6:27b",
+    "aggregatedAgentsCost": 0,
+    "usage": {
+      "inputTokens": 441548,
+      "outputTokens": 3726,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalCost": 0
+    },
+    "aggregateUsage": {
+      "inputTokens": 441548,
+      "outputTokens": 3726,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalCost": 0
+    }
+  },
+  "messages_path": "/teamspace/studios/this_studio/.cline/data/sessions/1782534975487_3vqvq/1782534975487_3vqvq.messages.json"
+}

@@ -1,0 +1,8 @@
+README.md
+setup.py
+video_generation_app.egg-info/PKG-INFO
+video_generation_app.egg-info/SOURCES.txt
+video_generation_app.egg-info/dependency_links.txt
+video_generation_app.egg-info/entry_points.txt
+video_generation_app.egg-info/requires.txt
+video_generation_app.egg-info/top_level.txt

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "session_id": "1782540237498_2yesd",
+  "source": "vscode",
+  "pid": 270912,
+  "started_at": "2026-06-27T06:03:57.508Z",
+  "exit_code": null,
+  "status": "idle",
+  "interactive": true,
+  "provider": "ollama",
+  "model": "qwen3.6:27b",
+  "cwd": "/teamspace/studios/this_studio",
+  "workspace_root": "/teamspace/studios/this_studio",
+  "enable_tools": true,
+  "enable_spawn": false,
+  "enable_teams": false,
+  "prompt": "go a head and execute these steps and modify the files and create any files needed.\n\n1. `setup_comfyui.sh` - Downloads C",
+  "metadata": {
+    "title": "go a head and execute these steps and modify the files and create any files needed.\n\n1. `setup_comfyui.sh` - Downloads C",
+    "isFavorited": false,
+    "size": 61553,
+    "totalCost": 0,
+    "tokensIn": 0,
+    "tokensOut": 0,
+    "cacheWrites": 0,
+    "cacheReads": 0,
+    "modelId": "qwen3.6:27b",
+    "aggregatedAgentsCost": 0,
+    "usage": {
+      "inputTokens": 40415,
+      "outputTokens": 1774,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalCost": 0
+    },
+    "aggregateUsage": {
+      "inputTokens": 40415,
+      "outputTokens": 1774,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "totalCost": 0
+    }
+  },
+  "messages_path": "/teamspace/studios/this_studio/.cline/data/sessions/1782540237498_2yesd/1782540237498_2yesd.messages.json"
+}
